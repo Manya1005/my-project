@@ -1,0 +1,4 @@
+mkdir git-practice
+cd git-practice
+git init
+echo "My first git project" > README.md
